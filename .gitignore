@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+shared_cache/
+web/art/
+data/*.csv
+data/*.htm
+data/*.html

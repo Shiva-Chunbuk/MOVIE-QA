@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0c0d10">
+  <title>MovieQA — Discover movies by scene, story and mood</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a href="./" class="brand"><img src="logo.svg" alt="">Movie<b>QA</b></a>
+      <nav>
+        <button id="discover" aria-pressed="true">Discover</button>
+        <button id="compare">Compare</button>
+        <button id="watchlist" aria-pressed="false"><i data-icon="save"></i>Watchlist <small id="total"></small></button>
+      </nav>
+      <button id="find"><i data-icon="search"></i>Search movies or describe a scene<kbd>/</kbd></button>
+    </div>
+  </header>
+  <main>
+    <section id="feature" aria-label="Featured movies">
+      <div class="wrap hero">
+        <div class="copy">
+          <div class="label">In the spotlight</div>
+          <h1 id="name"></h1>
+          <div id="meta"></div>
+          <p id="overview"></p>
+          <div class="actions">
+            <button id="ask" class="gold"><i data-icon="chat"></i>Ask about this movie</button>
+            <button id="save" class="secondary"></button>
+          </div>
+        </div>
+        <div class="slider">
+          <div id="dots"></div>
+          <button id="prev" aria-label="Previous movie"><i data-icon="left"></i></button>
+          <button id="next" aria-label="Next movie"><i data-icon="right"></i></button>
+        </div>
+      </div>
+    </section>
+    <section class="wrap library">
+      <div class="row">
+        <h2 id="heading">Explore movies</h2>
+        <button id="filters"><i data-icon="filter"></i> Filters <small id="filterCount"></small></button>
+      </div>
+      <div id="genres"></div>
+      <div id="grid"></div>
+      <p id="empty" hidden></p>
+    </section>
+  </main>
+  <footer class="wrap row"><span>MovieQA</span><button id="reviews"><i data-icon="chart"></i>Analyze your reviews</button></footer>
+  <dialog id="modal" aria-label="Movie tools">
+    <button class="close" aria-label="Close"><i data-icon="x"></i></button>
+    <div id="panel"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

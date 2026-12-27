@@ -1,0 +1,7 @@
+-r requirements.txt
+langchain-core>=1,<2
+faiss-cpu>=1.9,<2
+numpy>=1.25,<3
+selenium>=4.20,<5
+httpx>=0.27,<1
+python-dotenv>=1,<2
